@@ -1,0 +1,52 @@
+D:\Visual project\QuanLyTonKho44\bin\Debug\QuanLyTonKho44.exe.config
+D:\Visual project\QuanLyTonKho44\bin\Debug\QuanLyTonKho44.exe
+D:\Visual project\QuanLyTonKho44\bin\Debug\QuanLyTonKho44.pdb
+D:\Visual project\QuanLyTonKho44\bin\Debug\EPPlus.dll
+D:\Visual project\QuanLyTonKho44\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Visual project\QuanLyTonKho44\bin\Debug\Siticone.Desktop.UI.dll
+D:\Visual project\QuanLyTonKho44\bin\Debug\System.ComponentModel.Annotations.dll
+D:\Visual project\QuanLyTonKho44\bin\Debug\EPPlus.xml
+D:\Visual project\QuanLyTonKho44\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.csproj.AssemblyReference.cache
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.GiaoDienChinh.resources
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.Properties.Resources.resources
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.UC_CanhBaoTonKho.resources
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.UC_Cao.resources
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.UC_QuanLyTonKho.resources
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.UC_SoLuong.resources
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.UC_Thap.resources
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.UC_ThongTInThanhVien.resources
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.csproj.GenerateResource.cache
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.csproj.CoreCompileInputs.cache
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTo.E0428A45.Up2Date
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.exe
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.pdb
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.exe.config
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.UC_TonKhoLauNgay.resources
+D:\Visual project\QuanLyTonKho44\obj\Debug\QuanLyTonKho44.UC_NhapXuat.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\bin\Debug\QuanLyTonKho44.exe.config
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\bin\Debug\QuanLyTonKho44.exe
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\bin\Debug\QuanLyTonKho44.pdb
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\bin\Debug\EPPlus.dll
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\bin\Debug\Siticone.Desktop.UI.dll
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\bin\Debug\EPPlus.xml
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\bin\Debug\Microsoft.IO.RecyclableMemoryStream.xml
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.csproj.AssemblyReference.cache
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.exe.config
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.GiaoDienChinh.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.Properties.Resources.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.UC_CanhBaoTonKho.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.UC_Cao.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.UC_NhapXuat.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.UC_QuanLyTonKho.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.UC_SoLuong.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.UC_Thap.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.UC_ThongTInThanhVien.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.UC_TonKhoLauNgay.resources
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.csproj.GenerateResource.cache
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.csproj.CoreCompileInputs.cache
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTo.E0428A45.Up2Date
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.exe
+C:\Users\nguye\Documents\Downloads\3.QuanLyTonKhoTest44\obj\Debug\QuanLyTonKho44.pdb
